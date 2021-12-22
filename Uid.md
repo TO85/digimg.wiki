@@ -15,7 +15,7 @@ The first nibble will indicate class with varying bits allocated to type and seq
 * 0x6ABCDEF01234 - Class F:     16,700,000 Types with (20 bits)         1,000,000
 * 0x7ABCDEFA0123 - Class G:     64,000,000 Types with (16 bits)            65,536
 * 0x8ABCDEFAB012 - Class H:  4,000,000,000 Types with (12 bits)             4,096
-* 0xAABCDEFABC01 - Class I: 64,000,000,000 Types with  (8 bits)               256
+* 0x9ABCDEFABC01 - Class I: 64,000,000,000 Types with  (8 bits)               256
 ```
 ## Reservations
 
@@ -25,3 +25,10 @@ The first nibble will indicate class with varying bits allocated to type and seq
 * 0x4ABCD0ttt000~0x4ABCD0tttFFF - Class D 16,700,000 for 4,096 Frame Sequences per Title.
 * 0x80tttsss0000~0x080tttssFFFF - Class H up to 65,536 frames per Title and Frame Sequence.
 ```
+
+### Future Expansion
+```
+* 0x000000000000~0x0FFFFFFFFFF
+* 0xA00000000000~0xFFFFFFFFFFF
+```
+
